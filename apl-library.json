@@ -1,20 +1,20 @@
 {
-  "name": "raygeo",
-  "package": "raygeo",
-  "version": "1.0.0",
-  "title": "مكتبة raygeo — مكتبة raygeo للغة APL للغة APL",
-  "description": "مكتبة raygeo للغة APL. كلمات عربية للغة APL تلف حزمة raygeo.",
-  "entry": "raygeo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "raygeo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "raygeo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-raygeo"
+ "name": "raygeo",
+ "package": "raygeo",
+ "version": "1.0.0",
+ "title": "مكتبة raygeo للغة APL",
+ "description": "مكتبة raygeo للغة APL. كلمات عربية للغة APL تلف حزمة raygeo.",
+ "entry": "raygeo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "raygeo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "raygeo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-raygeo"
 }
